@@ -8,7 +8,7 @@ Currently there are three supported bundles for EMC developers:
 * `fv3-bundle`
 * `ioda-bundle`
 
-For more information on what a bundle is, and the differences between these three see INSERT NEW PAGE LINK HERE LATER.
+For more information on what a bundle is, and the differences between these three see [Bundles in ecbuild](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Bundles-in-ecbuild).
 
 Once you have determined which bundle you wish to clone and build, first you need to clone it.
 ```
