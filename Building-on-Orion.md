@@ -40,6 +40,12 @@ export SLURM_QOS=debug
 ```
 Please change this as appropriate if you are using `csh`, and ensure that `SLURM_ACCOUNT` is set to a HPC project that you have access to the queue for.
 
+Some tests (particularly FV3-JEDI ones) will fail without changing the stack size, so add this command:
+`ulimit -s unlimited`
+
+You may also want to explicitly set OMP threading to 1
+`export OMP_NUM_THREADS=1`
+
 
 # ecbuild commands
 The ecbuild command that you use will depend on what you are attempting to build.
