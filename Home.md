@@ -17,3 +17,5 @@ This wiki is designed to be a comprehensive resource for EMC developers on all t
 [Summary of JEDI Components](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Summary-of-JEDI-Components)
 
 [Summary of JEDI Directory Structure](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Summary-of-JEDI-Directory-Structure)
+
+[Introduction to YAML](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Introduction-to-YAML)
