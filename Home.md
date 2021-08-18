@@ -1,1 +1,11 @@
 Welcome to the JEDI-T2O wiki!
+
+This wiki is designed to be a comprehensive resource for EMC developers on all things JEDI and the evaluation, acceptance, and transition to operations of JEDI components for the next generation NCEP Unified Data Assimilation System.
+
+# Environment/Building/Computer Resources
+## Cloning/Building JEDI
+### General Instructions / Tips
+### Platform Specific Instructions
+[NOAA RDHPCS Hera](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Building-on-Hera)
+
+[MSU/NOAA RDHPCS Orion](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Building-on-Orion)
