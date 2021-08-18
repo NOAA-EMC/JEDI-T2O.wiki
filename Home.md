@@ -6,6 +6,7 @@ This wiki is designed to be a comprehensive resource for EMC developers on all t
 ## Cloning/Building JEDI
 ### General Instructions / Tips
 [Clone and Build a Bundle](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Clone-and-Build-a-Bundle)
+
 [Git Tips and Tricks](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Git-Tips-and-Tricks)
 ### Platform Specific Instructions
 [NOAA RDHPCS Hera](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Building-on-Hera)
