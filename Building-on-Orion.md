@@ -6,11 +6,11 @@ First, you must set the `JEDI_OPT` environment variable. This must be set both a
 
 If using `bash`:
 ```
-export JEDI_OPT=/work/noaa/da/grubin/opt/modules
+export JEDI_OPT=/work/noaa/da/jedipara/opt/modules
 ```
 If using `csh`:
 ```
-setenv JEDI_OPT /work/noaa/da/grubin/opt/modules
+setenv JEDI_OPT /work/noaa/da/jedipara/opt/modules
 ```
 
 Next, you need to add these JEDI modules for use
