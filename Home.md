@@ -20,4 +20,4 @@ This wiki is designed to be a comprehensive resource for EMC developers on all t
 
 [Introduction to YAML](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Introduction-to-YAML)
 
-[Instructions on how to launch Juptyer Lab](https://docs.google.com/document/d/1IycLX9OwbxgHUWiKSc6JTYiDZxWL8iqTYYJXDvFOlPc/edit) 
+[Instructions on how to launch Juptyer Lab on Hera](https://docs.google.com/document/d/1IycLX9OwbxgHUWiKSc6JTYiDZxWL8iqTYYJXDvFOlPc/edit) 
