@@ -11,7 +11,7 @@ This wiki is designed to be a comprehensive resource for EMC developers on all t
 ### Platform Specific Instructions
 [NOAA RDHPCS Hera](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Building-on-Hera)
 
-[Set Up Jupyter Notebooks on Hera](https://github.com/NOAA-EMC/JEDI-T2O/wiki#:~:text=Launch%20Jupyter%20Lab%20on%20Hera)
+[Set Up Jupyter Notebooks on Hera](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Launch-Jupyter-Lab-on-Hera)
 
 [MSU/NOAA RDHPCS Orion](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Building-on-Orion)
 
