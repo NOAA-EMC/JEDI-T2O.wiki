@@ -6,7 +6,7 @@ Using Jupyter Notebooks is an excellent tool for new Python users. The Jupyter n
 
 ### How to Launch Jupyter Lab:
 
-1. Login to Hera regularly and write down your Local (12345) and Remote (67890) port numbers that appear just above the “Welcome to Hera High Performance Computing system” box. Then sign out.
+1. Login to Hera as you would normally and write down your Local (12345) and Remote (67890) port numbers that appear just above the “Welcome to Hera High Performance Computing system” box. Then sign out.
 
 2. Login to Hera using the following command:
 
@@ -27,15 +27,16 @@ Using Jupyter Notebooks is an excellent tool for new Python users. The Jupyter n
     ```
 
 
-4. `cd` into the directory you would like to work
+4. `cd` into the directory you would like to work in
 
 5. Launch Jupyter Lab with the following command:
 
     ```jupyter lab --no-browser --port=8889```
 
-    Some output will then appear about the Jupyter Lab being launched
+    Some output will then appear about the Jupyter Lab being launched.
+    Towards the end of it, you will see one or more URLs that would take you to the same place.
 
-6. Copy and paste the link that appears in your terminal to your favorite web browser. The promt in your terminal should look something like this:
+6. Copy and paste the URL that appears in your terminal to your favorite web browser. The promt in your terminal should look something like this:
 
     ```
     To access the notebook, open this file in a browser:
@@ -43,12 +44,22 @@ Using Jupyter Notebooks is an excellent tool for new Python users. The Jupyter n
     Or copy and paste one of these URLs:
         http://localhost:8889/?token=5dfc63b24f0485df716951609b43c9bf85137fb86c478035
     ```
+   NOTE: Pasting the URL in a browser and hitting Enter will not got you anywhere yet. Read on!  
 
-7. Open a new terminal window and login to Hera using the following command. This sets up the appropriate tunneling. A reminder that the bolded number showed here is your Remote port number (see Step 1). Also, use your first and last name for typical login.
+7. Open a new terminal window and login to Hera using the following command. This sets up the appropriate tunneling. A reminder that the bolded number shown here is your Remote port number (see Step 1). Also, use your first and last name for typical login.
 
     > ssh -N -f -p **67890** -L 8889:localhost:8889 **First**.**Last**@localhost
 
-8. Go to the web browser with the url you copied in Step 6 and your Jupyter Lab should be activated.
+NOTE: If the command above returns an error message, try the following.
+      In your terminal (i.e. not on Hera yet), open /Users/your_username/.ssh/known_hosts
+      If the last line looks like this:
+      [localhost]:**67890** ssh-ed25519 blahblahblah
+      Replace blahblahblah with the string you see in the URL link 
+      immediately after the word "token" (see Page 6)
+      Save, exit and retry to connect to Hera
+
+8. Go back to the web browser with the URL you copied in Step 6 and your Jupyter Lab should be activated
+   It may take a moment to load.
 
 
 
