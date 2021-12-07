@@ -53,10 +53,10 @@ Using Jupyter Notebooks is an excellent tool for new Python users. The Jupyter n
 NOTE: If the command above returns an error message, try the following.
       In your terminal (i.e. not on Hera yet), open /Users/your_username/.ssh/known_hosts
       If the last line looks like this:
-      [localhost]:**67890** ssh-ed25519 blahblahblah
-      Replace blahblahblah with the string you see in the URL link 
-      immediately after the word "token" (see Page 6)
-      Save, exit and retry to connect to Hera
+
+[localhost]:**67890** ssh-ed25519 **blahblahblah**
+
+Replace **blahblahblah** with the string you see in the URL link immediately after the word "token" (see step 6). Save, exit, and retry to connect to Hera
 
 8. Go back to the web browser with the URL you copied in Step 6 and your Jupyter Lab should be activated
    It may take a moment to load.
