@@ -10,7 +10,7 @@ Using Jupyter Notebooks is an excellent tool for new Python users. The Jupyter n
 
 2. Login to Hera using the following command:
 
-    > ssh - XL **67890**:localhost:**12345** **First**.**Last**@hera-rsa.princeton.rdhpcs.noaa.gov
+    > ssh -XL **67890**:localhost:**12345** **First**.**Last**@hera-rsa.princeton.rdhpcs.noaa.gov
 
     or
 
