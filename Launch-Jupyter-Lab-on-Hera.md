@@ -82,7 +82,7 @@ Within your `~/.bashrc` file, you can set an alias that will run the command in 
 
 ```jupyter_lab=’jupyter lab --no_browser --port=8889’```
 
-Doing this will now allow you to just run the command: `jupyter_lab` in your terminal window and it will launch jupyter lab without having to type all of the other information.
+Doing this will now allow you to just run the command: `jupyter_lab` in your terminal window and it will launch jupyter lab without having to type all of the other information. Note that you may need to choose a different port if someone else is currently running something using port 8889 on Hera.
 
 #### Now your following workflow to sign in would be:
 
