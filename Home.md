@@ -15,6 +15,8 @@ This wiki is designed to be a comprehensive resource for EMC developers on all t
 
 [MSU/NOAA RDHPCS Orion](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Building-on-Orion)
 
+[Set Up Jupyter Notebooks on Orion](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Use-Jupyter-Notebooks-on-Orion)
+
 # General Information about JEDI
 [Summary of JEDI Components](https://github.com/NOAA-EMC/JEDI-T2O/wiki/Summary-of-JEDI-Components)
 
