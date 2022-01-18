@@ -43,6 +43,9 @@ Please change this as appropriate if you are using `csh`, and ensure that `SLURM
 Some tests (particularly FV3-JEDI ones) will fail without changing the stack size, so add this command:
 `ulimit -s unlimited`
 
+Some tests (particularly FV3-JEDI ones) may also fail if the submitted job is assigned to node(s) with other users' jobs running concurrently and the job tries to access shared memory. If your test(s) failed with error message that reads "unable to allocate shared memory", add this command:
+`export SLURM_EXCLUSIVE=user`
+
 You may also want to explicitly set OMP threading to 1
 `export OMP_NUM_THREADS=1`
 
