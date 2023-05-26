@@ -9,6 +9,7 @@ On August 13, 2021, GitHub started requiring the use of personal access tokens t
 * Click `Generate new token`
 * Give it a name under `Note`, make sure all under `repo` are checked (and check whatever else you want to allow this token to have permissions for
 * Now once you have a token generated, it will be your `password` when you `git clone` or `git pull` or `git push`.
+* Copy/save this token somewhere! Once you leave this page you cannot view it again, you'll have to generate a new one.
 
 ## Cache Your Token
 Being prompted to enter your token/password 100x a day is annoying and inefficient. You can create a file that will be used to store this token for future use.
